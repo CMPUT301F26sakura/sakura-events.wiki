@@ -6,4 +6,5 @@ Welcome to the sakura-events wiki!
 
 Student test pages:\
 [[David Test page]]\
-[David's test project](https://github.com/orgs/CMPUT301F26sakura/projects/2)
+[David's test project](https://github.com/orgs/CMPUT301F26sakura/projects/2)\
+[[Mustafa Test]]
