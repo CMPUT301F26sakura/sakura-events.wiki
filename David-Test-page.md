@@ -1,1 +1,1 @@
-[[home]]
+This is a test page to demonstrate creation of a wiki page. [[home]]
