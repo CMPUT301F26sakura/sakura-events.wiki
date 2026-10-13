@@ -1,11 +1,8 @@
 Welcome to the sakura-events wiki!
 
-[[Product Backlog]]
+[[Product Backlog]]\
+[[User Interface Mockups and Storyboard Sequences]]\
+[[Object-Oriented Analysis]]\
 
-[[User Interface Mockups and Storyboard Sequences]]
-
-[[Object-Oriented Analysis]]
-
-
-Student test pages:
+Student test pages:\
 [[David Test page]]
