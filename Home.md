@@ -8,3 +8,4 @@ Student test pages:\
 [[David Test page]]\
 [David's test project](https://github.com/orgs/CMPUT301F26sakura/projects/2)\
 [[Mustafa Test]]
+[Mustafa Test Project](https://github.com/orgs/CMPUT301F26sakura/projects/6)\
