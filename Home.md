@@ -12,5 +12,5 @@ Student test pages:\
 [[Hunter test page]]\
 [Hunter Test Project](https://github.com/orgs/CMPUT301F26sakura/projects/9)\
 [[sam test]]\
-[sam test project](https://github.com/orgs/CMPUT301F26sakura/projects/10)
+[sam test project](https://github.com/orgs/CMPUT301F26sakura/projects/10)\
 [[Devesh's Test Page]]\
