@@ -10,4 +10,6 @@ Student test pages:\
 [[Mustafa Test]]\
 [Mustafa Test Project](https://github.com/orgs/CMPUT301F26sakura/projects/6)\
 [[Hunter test page]]\
-[Hunter Test Project](https://github.com/orgs/CMPUT301F26sakura/projects/9)
+[Hunter Test Project](https://github.com/orgs/CMPUT301F26sakura/projects/9)\
+[[sam test]]\
+[sam test project](https://github.com/orgs/CMPUT301F26sakura/projects/10)
