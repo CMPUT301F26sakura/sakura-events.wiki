@@ -1,0 +1,1 @@
+This is Devesh's test page to practice the creation of a wiki page. [Home](https://github.com/CMPUT301F26sakura/sakura-events/wiki)
