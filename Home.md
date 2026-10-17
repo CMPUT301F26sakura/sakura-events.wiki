@@ -15,4 +15,4 @@ Student test pages:\
 [sam test project](https://github.com/orgs/CMPUT301F26sakura/projects/10)\
 [[Devesh's Test Page]]\
 [Devesh's Test Project](https://github.com/orgs/CMPUT301F26sakura/projects/12)\
-[[Mohammed Test Page]]\
+[[Mohammed Test Page]]
