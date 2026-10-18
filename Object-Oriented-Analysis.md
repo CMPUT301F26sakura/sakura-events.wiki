@@ -3,11 +3,12 @@ Responsibilities | Collaborators
 -- | --
 Possess a waitlist of entrants. | Campsite owners
 Be able to have a cap to the number of entrants on the waitlist. | Campsites
-Be able to select a defined number of entrants at once as lottery winners. | Entrants
+Be able to select a defined number of entrants to win the lottery at once. | Entrants
 Have a time window over which it opperates. | Admins
 Contain an arbitrary number of campsites. | Notices
 Be joinable by entrants. | 
 Be leavable by entrants. | 
 Send notifications to winners and losers | 
+Be updateable | 
 
 
