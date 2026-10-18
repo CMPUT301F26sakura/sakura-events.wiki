@@ -9,6 +9,7 @@ Contain an arbitrary number of campsites. | Notices
 Be joinable by entrants. | 
 Be leavable by entrants. | 
 Send notifications to winners and losers | 
+Allow the campsite owner to send notifications to members of the waitlist. | 
 Be updateable | 
 
 
