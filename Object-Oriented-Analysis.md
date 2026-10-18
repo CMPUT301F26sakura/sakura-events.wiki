@@ -1,5 +1,5 @@
 ### Lottery
-Responsibilities | Collaborators
+Responsibilities | Collaborators | Beep
 -- | -- | --
 Possess a waitlist of entrants. | Campsite owners
 Be able to have a cap to the number of entrants on the waitlist. | Campsites
