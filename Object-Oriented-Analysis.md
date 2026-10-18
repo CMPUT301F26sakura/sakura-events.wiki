@@ -13,3 +13,18 @@ Allow the campsite owner to send notifications to members of the waitlist. |
 Be updateable | 
 
 
+### Campsite
+Responsibilities | Collaborators
+-- | --
+Get a name | Campsite owners
+Get a location | Entrants
+Get a maximum occupancy | Admins 
+Get a price |
+Be updateable for rating |
+Get optional promotional images |
+Get rules |
+Get cancellation policy |
+Get availability |
+Be reservable by entrants|
+Be manageable by campsite owers |
+Be regulated by admins |
