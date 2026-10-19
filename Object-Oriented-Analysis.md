@@ -26,6 +26,17 @@ Get rules |
 Get cancellation policy |
 Get availability |
 Be reservable by entrants|
-Be manageable by campsite owers |
+Be manageable by campsite owners |
 Be regulated by admins |
 Track time & date |
+
+### Campsite Owner
+Responsibilities   | Collaborators
+-- | --
+Register a campsite | Campsite
+Update campsite details | Campsite  
+View a list of owned campsites | Campsite
+Create and mange campsite lotteries | Lottery
+View lottery waiting lists | Lottery 
+Send notifications  to waiting list entrants | Lottery
+
