@@ -3,7 +3,7 @@ This is Devesh's test page to practice the creation of a wiki page. [Home](https
 ### Reservation
 Responsibilities | Collaborators
 -- | --
-Associate a winning entrant with a specific campsite and selected dates. | Entrants
+Associate a winning entrant with a specific campsite and selected dates. | Entrant
 Track and update the lifecycle status of a reservation (active, past, cancelled, declined, or rejected). | Campsite
 Enforce entrant confirmation of campsite rules and policies prior to finalizing a reservation. | Campsite Owner
 Provide reservation records and cancellation via notifications. | Notification
