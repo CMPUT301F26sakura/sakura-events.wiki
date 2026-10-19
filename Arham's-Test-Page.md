@@ -14,4 +14,4 @@ Arham's Test page
 | Be viewable in a campsite owner's list of sent notifications | |
 | Be logged so admins can review all notifications | |
 | Allow a campsite owner to message an entrant who is reserving | |
-| Be logged so admins can review owner-to-entrant messages | |
+| Be logged so admins can review entrant messages from owners | |
