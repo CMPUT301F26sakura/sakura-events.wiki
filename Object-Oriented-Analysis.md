@@ -94,3 +94,15 @@ Facilitate direct messaging between a campsite owner and the reserving entrant. 
 Trigger notifications for reservation confirmations, cancellations, and owner rejections. | Lottery
 Present valid, available dates to entrants who have won a campsite lottery. | 
 Prevent scheduling conflicts by tracking which dates are successfully converted into active reservations. | 
+
+### Admin
+Responsibilities | Collaborators
+-- | --
+Browse and remove registered campsites. | Campsite
+Browse and remove user and entrant profiles. | Entrant
+Browse and remove uploaded images. | Campsite Owner
+Remove campsite owners who violate app policies. | Notification
+Review logs of all sent notifications. | Reservation
+Review logs of direct messages between campsite owners and entrants. | Lottery
+Regulate campsite listings and overall application moderation. | 
+Act with dual capabilities as a campsite owner and/or entrant using an admin profile. |
