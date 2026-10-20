@@ -1,19 +1,19 @@
 First Half:
     [US 01.09.01 As an entrant, I want to be identified by my device, so that I do not have to use a username and password.](https://github.com/CMPUT301F26sakura/sakura-events/issues/56)
     [Feature](https://github.com/CMPUT301F26sakura/sakura-events/issues?q=is%3Aissue+state%3Aopen+field.halfway%3A%22First+Half%22+type%3AFeature)
-    CMPUT301F26sakura/sakura-events#56 · opened 3d ago
+    CMPUT301F26sakura/sakura-events#56 · opened 3d ago\
     [US 01.04.03 As an entrant, if I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me.](https://github.com/CMPUT301F26sakura/sakura-events/issues/47)
     [Feature](https://github.com/CMPUT301F26sakura/sakura-events/issues?q=is%3Aissue+state%3Aopen+field.halfway%3A%22First+Half%22+type%3AFeature)
-    CMPUT301F26sakura/sakura-events#47 · opened 3d ago
+    CMPUT301F26sakura/sakura-events#47 · opened 3d ago\
     [US 01.04.01 As an entrant, if I win the lottery, I want to see available dates that I can reserve the campsite for.](https://github.com/CMPUT301F26sakura/sakura-events/issues/45)
     [Feature](https://github.com/CMPUT301F26sakura/sakura-events/issues?q=is%3Aissue+state%3Aopen+field.halfway%3A%22First+Half%22+type%3AFeature)
-    CMPUT301F26sakura/sakura-events#45 · opened 3d ago
+    CMPUT301F26sakura/sakura-events#45 · opened 3d ago\
     [US 01.03.02 As an entrant, I want to receive a notification when I lose the campsite lottery.](https://github.com/CMPUT301F26sakura/sakura-events/issues/44)
     [Feature](https://github.com/CMPUT301F26sakura/sakura-events/issues?q=is%3Aissue+state%3Aopen+field.halfway%3A%22First+Half%22+type%3AFeature)
     CMPUT301F26sakura/sakura-events#44 · opened 3d ago
     [US 01.03.01 As an entrant, I want to receive a notification when I win the campsite lottery.](https://github.com/CMPUT301F26sakura/sakura-events/issues/43)
     [Feature](https://github.com/CMPUT301F26sakura/sakura-events/issues?q=is%3Aissue+state%3Aopen+field.halfway%3A%22First+Half%22+type%3AFeature)
-    CMPUT301F26sakura/sakura-events#43 · opened 3d ago
+    CMPUT301F26sakura/sakura-events#43 · opened 3d ago\
     [US 01.02.01 As an entrant, I want to join the waiting list for a campsite lottery.](https://github.com/CMPUT301F26sakura/sakura-events/issues/41)
     [Feature](https://github.com/CMPUT301F26sakura/sakura-events/issues?q=is%3Aissue+state%3Aopen+field.halfway%3A%22First+Half%22+type%3AFeature)
     CMPUT301F26sakura/sakura-events#41 · opened 3d ago
