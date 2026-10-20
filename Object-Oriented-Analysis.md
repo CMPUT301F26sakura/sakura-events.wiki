@@ -81,3 +81,16 @@ Be viewable in a campsite owner's list of sent notifications |
 Be logged so admins can review all notifications |
 Allow a campsite owner to message an entrant who is reserving |
 Be logged so admins can review entrant messages from owners |
+
+
+### Reservation
+Responsibilities | Collaborators
+-- | --
+Associate a winning entrant with a specific campsite and selected dates. | Entrant
+Track and update the lifecycle status of a reservation (active, past, cancelled, declined, or rejected). | Campsite
+Enforce entrant confirmation of campsite rules and policies prior to finalizing a reservation. | Campsite Owner
+Provide reservation records and cancellation via notifications. | Notification
+Facilitate direct messaging between a campsite owner and the reserving entrant. | Admin
+Trigger notifications for reservation confirmations, cancellations, and owner rejections. | Lottery
+Present valid, available dates to entrants who have won a campsite lottery. | 
+Prevent scheduling conflicts by tracking which dates are successfully converted into active reservations. | 
