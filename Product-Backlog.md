@@ -87,7 +87,11 @@ First Half:\
     [Feature](https://github.com/CMPUT301F26sakura/sakura-events/issues?q=is%3Aissue+state%3Aopen+field.halfway%3A%22First+Half%22+type%3AFeature)
     CMPUT301F26sakura/sakura-events#2 · opened 1w ago\
     [US 03.01.01 As an admin, I want to remove registered campsites.](https://github.com/CMPUT301F26sakura/sakura-events/issues/1)
-
+\
+\
+\
+\
+\
 
 
 Second Half:
@@ -165,8 +169,6 @@ Second Half:
     [US 03.08.01 As an admin, I want to review logs of all notifications.](https://github.com/CMPUT301F26sakura/sakura-events/issues/14)
     [Feature](https://github.com/CMPUT301F26sakura/sakura-events/issues?q=is%3Aissue+state%3Aopen+field.halfway%3A%22Second+Half%22+type%3AFeature)
     CMPUT301F26sakura/sakura-events#14 · opened 3d ago\
-(0)
-
     [US 03.07.01 As an admin, I want to remove campsite owners that violate app policy.](https://github.com/CMPUT301F26sakura/sakura-events/issues/13)
     [Feature](https://github.com/CMPUT301F26sakura/sakura-events/issues?q=is%3Aissue+state%3Aopen+field.halfway%3A%22Second+Half%22+type%3AFeature)
     CMPUT301F26sakura/sakura-events#13 · opened 3d ago\
