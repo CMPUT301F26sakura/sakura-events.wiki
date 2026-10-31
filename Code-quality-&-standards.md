@@ -7,3 +7,4 @@ Story points | For this project story points range from 1 to 6. Time and difficu
 Naming convention: Classes | Classes will use PascalCase (where the first letter of every word is capitalized)
 Naming convention: Functions| Functions will use camelCase (where the first word is left lowercase and the first letter of all the remaining words are capitalized)
 Naming convention: Variables | variables will use snake_case (where all letters are lower case and words are separated by underscores).
+Class properties: Privacy | The default visibility for class properties is private. This is just the default, there can and will be situations where a property should be public. This also means the use of getters and setters for interacting with these private properties.
