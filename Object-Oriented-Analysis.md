@@ -2,7 +2,7 @@
 Responsibilities | Collaborators
 -- | --
  | Campsite owners
-Be able to have a cap to the number of entrants on the waitlist. | Campsites
+ | Campsites
 Be able to select a defined number of entrants to win the lottery at once. | Entrants
 Have a time window over which it opperates. | Admins
 Contain an arbitrary number of campsites. | Notices
@@ -17,6 +17,7 @@ Be updateable |
 Responsibilities | Collaborators
 -- | --
 Possess a waitlist of entrants. | 
+Be able to have a cap to the number of entrants on the waitlist. | 
 Get a name | Campsite owners
 Get a location | Entrants
 Get a maximum occupancy | Admins 
