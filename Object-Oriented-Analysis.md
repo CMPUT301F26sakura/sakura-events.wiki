@@ -1,8 +1,8 @@
 ### Lottery
 Responsibilities | Collaborators
 -- | --
- | Campsite owners
- | Campsites
+. | Campsite owners
+. | Campsites
 Be able to select a defined number of entrants to win the lottery at once. | Entrants
 Have a time window over which it opperates. | Admins
 Contain an arbitrary number of campsites. | Notices
