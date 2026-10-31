@@ -1,6 +1,5 @@
 Topic | Standard
 -- | --
-
 For graphical design elements | Use variables for commonly repeated components. EX: For font size, font style, color, etc..., use a single variable that every instance will refer back to. This allows us to update the one variable and have the entire app update to stay consistent. It also makes enabling some of the wow factors easier as we can target the variables.
 Single line if statements | TBD
 Date formatting | Dates will be stored as strings following the ISO 8601 format. That is "YYYY-MM-DD" as numbers. Eg: "2026-10-31" for october 31st, 2026.
