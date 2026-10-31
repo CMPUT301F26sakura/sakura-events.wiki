@@ -3,7 +3,10 @@ Welcome to the sakura-events wiki!
 [[Product Backlog]]\
 [[User Interface Mockups and Storyboard Sequences]]\
 [[Object-Oriented Analysis]]\
-[[UML class diagrams]]
+[[UML class diagrams]]\
+
+
+[[Code quality & standards]]
 
 Student test pages:\
 [[David Test page]]\
