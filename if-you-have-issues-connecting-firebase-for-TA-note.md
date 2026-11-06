@@ -8,3 +8,5 @@ google-services.json
 
 file
 
+if you are testing with firebase
+
