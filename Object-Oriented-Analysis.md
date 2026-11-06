@@ -18,8 +18,8 @@ Possess a waitlist of entrants. | Campsite owners
 Be able to have a cap to the number of entrants on the waitlist. | Entrants
 Get a name | Admins
 Get a location | Reservations
-Get a maximum occupancy |  
-Get a price | Lottery
+Get a maximum occupancy | Lottery 
+Get a price | 
 Be updateable for rating | 
 Get optional promotional images |
 Get rules |
