@@ -10,4 +10,4 @@
 * [[Code Quality and Standards]]
 * [[Planning and Reviews]]
 * [[Reworked User Interface Mockups and Storyboard Sequences]] (Admin Reworked)
-* [[if you have issues connecting firebase for TA note]] 
+* [[If you have issues connecting to Firebase (TA Note)]] 
