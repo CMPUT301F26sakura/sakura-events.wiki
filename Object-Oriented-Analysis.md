@@ -1,14 +1,12 @@
 ### Lottery
 Responsibilities | Collaborators
 -- | --
-. | Campsite owners
-. | Campsites
 Be able to select a defined number of entrants to win the lottery at once. | Entrants
 Have a time window over which it opperates. | Admins
 Contain an arbitrary number of campsites. | Notices
 Be joinable by entrants. | Reservations
-Be leavable by entrants. | 
-Send notifications to winners and losers | 
+Be leavable by entrants. | Campsite owners
+Send notifications to winners and losers | Campsites
 Allow the campsite owner to send notifications to members of the waitlist. | 
 Be updateable | 
 
@@ -16,13 +14,13 @@ Be updateable |
 ### Campsite
 Responsibilities | Collaborators
 -- | --
-Possess a waitlist of entrants. | 
-Be able to have a cap to the number of entrants on the waitlist. | 
-Get a name | Campsite owners
-Get a location | Entrants
-Get a maximum occupancy | Admins 
+Possess a waitlist of entrants. | Campsite owners
+Be able to have a cap to the number of entrants on the waitlist. | Entrants
+Get a name | Admins
+Get a location | Reservations
+Get a maximum occupancy |  
 Get a price | Lottery
-Be updateable for rating | Reservations
+Be updateable for rating | 
 Get optional promotional images |
 Get rules |
 Get cancellation policy |
