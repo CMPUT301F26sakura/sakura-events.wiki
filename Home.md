@@ -7,6 +7,6 @@
 # Project Part 3 Deliverables:
 
 * [[UML Class Diagrams]]  
-* [[Code Quality and Standards]]
-* [[Planning and Reviews]]
+* [[Code Quality and Standards]]  
+* [[Planning and Reviews]]  
 
