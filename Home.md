@@ -13,3 +13,5 @@
 * [[If you have issues connecting to Firebase (TA Note)]] 
 
 # Project Part 4 Deliverables:
+
+* [[Final UML Class Diagrams]]
