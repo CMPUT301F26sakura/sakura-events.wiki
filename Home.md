@@ -16,3 +16,4 @@
 
 * [[Final UML Class Diagrams]]
 * [[Code Quality and Standards]]
+* [[Final Planning and Reviews]]
