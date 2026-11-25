@@ -15,3 +15,4 @@
 # Project Part 4 Deliverables:
 
 * [[Final UML Class Diagrams]]
+* [[Code Quality and Standards]]
