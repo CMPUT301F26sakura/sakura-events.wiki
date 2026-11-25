@@ -11,3 +11,5 @@
 * [[Planning and Reviews]]
 * [[Reworked User Interface Mockups and Storyboard Sequences]] (Admin Reworked)
 * [[If you have issues connecting to Firebase (TA Note)]] 
+
+# Project Part 4 Deliverables:
