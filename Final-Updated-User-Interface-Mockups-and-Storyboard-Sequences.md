@@ -1,0 +1,2 @@
+This is where the final UPDATED Figma UI screens as well as the storyboard sequences will go.  
+Please note that this should closely resemble the running app as we will lose marks if we don't have it look like Figma. Minor stuff is fine.
