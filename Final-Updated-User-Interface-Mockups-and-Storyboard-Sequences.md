@@ -6,3 +6,5 @@ Please note that this should closely resemble the running app as we will lose ma
 <img width="1058" height="8155" alt="User Interfaces" src="https://github.com/user-attachments/assets/83c60fd7-b5f3-4339-b0f0-6b2c4fa1445f" />
 
 # Storyboard Sequence (Please kindly open image in new tab for better view)
+
+<img width="4057" height="20935" alt="Storyboard Sequence" src="https://github.com/user-attachments/assets/ae53f5e3-0209-42c9-80d3-c0607b8a81c5" />
